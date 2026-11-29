@@ -38,7 +38,7 @@ jobs:
       - name: Generate Streak Stats Card
         uses: DenverCoder1/github-readme-streak-stats@main
         with:
-          options: user=KalaiScript&theme=tokyonight&hide_border=true
+          options: user=KalaiScript&theme=tokyonight&hide_border=true&timezone=Asia/Kolkata
           path: assets/github-readme-streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 

@@ -318,7 +318,6 @@
           <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
         </a>
         &nbsp;
-        <a href="https://geeksforgeeks.org/" target="_blank">
         <a href="https://www.geeksforgeeks.org/profile/kalai1script" target="_blank">
           <img src="https://img.shields.io/badge/GeeksforGeeks-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
         </a>
@@ -336,6 +335,28 @@
     </td>
   </tr>
 </table>
+
+<br />
+
+<details>
+  <summary><b>📜 Click to view Verified Industry Certifications</b></summary>
+  <br />
+  <table border="0" width="100%" cellpadding="6" cellspacing="0">
+    <tr>
+      <td width="60%" valign="middle">
+        <ul>
+          <li>🏷️ <b>AWS Certified Solutions Architect (Associate)</b> — Amazon Web Services</li>
+          <li>🏷️ <b>Google Cloud Digital Leader</b> — Google Cloud Platform</li>
+          <li>🏷️ <b>HashiCorp Certified: Terraform Associate</b> — HashiCorp</li>
+          <li>🏷️ <b>Full Stack Web Development & Architecture</b> — Meta</li>
+        </ul>
+      </td>
+      <td width="40%" align="center" valign="middle">
+        <img src="assets/deep-focus.svg" alt="Deep Focus Certifications" width="70%" />
+      </td>
+    </tr>
+  </table>
+</details>
 
 <br />
 
