@@ -12,6 +12,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: generate-github-stats
+  cancel-in-progress: false
+
 jobs:
   generate-stats:
     runs-on: ubuntu-latest
@@ -25,7 +29,7 @@ jobs:
           card: stats
           options: username=KalaiScript&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true
           path: assets/github-readme-stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Generate Languages Card
         uses: stats-organization/github-readme-stats-action@v2
@@ -33,14 +37,14 @@ jobs:
           card: top-langs
           options: username=KalaiScript&layout=compact&theme=tokyonight&hide_border=true&langs_count=8
           path: assets/github-readme-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Generate Streak Stats Card
         uses: DenverCoder1/github-readme-streak-stats@main
         with:
           options: user=KalaiScript&theme=tokyonight&hide_border=true&timezone=Asia/Kolkata
           path: assets/github-readme-streak.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Generate Pin - LinkedAudit
         uses: stats-organization/github-readme-stats-action@v2
@@ -48,7 +52,7 @@ jobs:
           card: pin
           options: username=KalaiScript&repo=LinkedAudit&theme=tokyonight
           path: assets/github-pin-linkedaudit.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Generate Pin - Pyrynx
         uses: stats-organization/github-readme-stats-action@v2
@@ -56,7 +60,7 @@ jobs:
           card: pin
           options: username=KalaiScript&repo=Pyrynx&theme=tokyonight
           path: assets/github-pin-pyrynx.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Generate Pin - AI-CareerForge
         uses: stats-organization/github-readme-stats-action@v2
@@ -64,7 +68,7 @@ jobs:
           card: pin
           options: username=KalaiScript&repo=AI-CareerForge&theme=tokyonight
           path: assets/github-pin-careerforge.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Generate Pin - All-semester-CGPA-calculator
         uses: stats-organization/github-readme-stats-action@v2
@@ -72,7 +76,7 @@ jobs:
           card: pin
           options: username=KalaiScript&repo=All-semester-CGPA-calculator&theme=tokyonight
           path: assets/github-pin-cgpa.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Commit and Push changes
         run: |
