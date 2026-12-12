@@ -174,7 +174,7 @@
 </p>
 
 <div align="center">
-  <code>Git Commit / Push</code> ➔ 
+  <code>Git Committ / Pushh</code> ➔ 
   <code>Automated Tests & Lint</code> ➔ 
   <code>Docker Multi-Stage Build</code> ➔ 
   <code>Cloud Container Deployment</code> ➔ 
