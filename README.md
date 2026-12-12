@@ -50,11 +50,11 @@
   <tr>
     <td width="65%" valign="top">
       <p>
-        Beyond engineering scalable distributed backends, I am an active <b>Tech Content Creator</b> and <b>Personal Branding Strategist</b>. I help software engineers, tech creators, and founders build high-converting digital footprints, scale their professional voice, and stand out on LinkedIn, GitHub, and across the developer ecosystem.
+        Beyond engineering scalable distributed backends, I am an active <b>Tech Content Creator</b> and <b>Personal Branding Strategist</b>. I help software engineers, tech creators, and founders build high-converting digital footprints, scale their professional voice, and stand out on LinkedIn, GitHub and across the developer ecosystem.
       </p>
       <ul>
-        <li>🚀 <b>Personal Brand Positioning:</b> Helping engineers craft distinctive developer personas, optimize profiles, and attract top-tier opportunities.</li>
-        <li>✍️ <b>Technical Content & Insights:</b> Breaking down full-stack development, AI automation workflows, Cloud DevOps, and clean architecture.</li>
+        <li>🚀 <b>Personal Brand Positioning:</b> Helping engineers craft distinctive developer personas, optimize profiles and attract top-tier opportunities.</li>
+        <li>✍️ <b>Technical Content & Insights:</b> Breaking down full-stack development, AI automation workflows, Cloud DevOps and clean architecture.</li>
         <li>🛡️ <b>Creator of <a href="https://github.com/KalaiScript/LinkedAudit">LinkedAudit</a> (<a href="https://linkhive-linkedin.vercel.app/" target="_blank">Visit Live App</a>):</b> Built an automated AI diagnostic tool that evaluates developer LinkedIn profiles and optimizes resume visibility.</li>
       </ul>
     </td>
