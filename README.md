@@ -50,7 +50,7 @@
   <tr>
     <td width="65%" valign="top">
       <p>
-        Beyond engineering scalable distributed backends, I am an active <b>Tech Content Creator</b> and <b>Personal Branding Strategist</b>. I help software engineers, tech creators and founders build high-converting digital footprints, scale their professional voice, and stand out on LinkedIn, GitHub and across the developer ecosystem.
+        Beyond engineering scalable distributed backends, I am an active <b>Tech Content Creator</b> and <b>Personal Branding Strategist</b>. I help software engineers, tech creators and founders build high-converting digital footprints, scale their professional voice and stand out on LinkedIn, GitHub and across the developer ecosystem.
       </p>
       <ul>
         <li>🚀 <b>Personal Brand Positioning:</b> Helping engineers craft distinctive developer personas, optimize profiles and attract top-tier opportunities.</li>
@@ -174,7 +174,7 @@
 </p>
 
 <div align="center">
-  <code>Git Committ / Pushh</code> ➔ 
+  <code>Git Commit / Push</code> ➔ 
   <code>Automated Tests & Lint</code> ➔ 
   <code>Docker Multi-Stage Build</code> ➔ 
   <code>Cloud Container Deployment</code> ➔ 
