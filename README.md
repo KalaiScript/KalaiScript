@@ -83,7 +83,7 @@
 <!-- 02. BENTO TECH ARSENAL -->
 <!-- ========================================================================= -->
 
-## 🛠️ Tech Arsenal & Systems Matrix
+## 🛠️ Tech Arsenal & Systems Matrixx
 
 <p align="left">
   Carefully selected production technologies utilized across the software development lifecycle:
