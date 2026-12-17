@@ -41,7 +41,7 @@
 <br />
 
 <!-- ========================================================================= -->
-<!-- 01. TECH CONTENT CREATION & PERSONAL BRANDING -->
+<!-- 01. TECH CONTENT CREATION & PERSONAL BRANDINGG -->
 <!-- ========================================================================= -->
 
 ## 🎙️ Tech Content Creation & Personal Branding
