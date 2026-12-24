@@ -54,7 +54,7 @@
       </p>
       <ul>
         <li>🚀 <b>Personal Brand Positioning: </b> Helping engineers craft distinctive developer personas, optimize profiles and attract top-tier opportunities.</li>
-        <li>✍️ <b>Technical Content & Insights: </b> Breaking down full-stack development, AI automation workflows, Cloud DevOps and clean architecture.</li>
+        <li>✍️ <b>Technical Content & Insights: </b> Breaking down full-stack development, AI automation workflows, Cloud DevOps and clean architecture..</li>
         <li>🛡️ <b>Creator of <a href="https://github.com/KalaiScript/LinkedAudit">LinkedAudit</a> (<a href="https://linkhive-linkedin.vercel.app/" target="_blank">Visit Live App</a>):</b> Built an automated AI diagnostic tool that evaluates developer LinkedIn profiles and optimizes resume visibility.</li>
       </ul>
     </td>
