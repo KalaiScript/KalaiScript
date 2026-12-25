@@ -86,7 +86,7 @@
 ## 🛠️ Tech Arsenal & Systems Matrixx
 
 <p align="left">
-  Carefully selected production technologies utilized across the software development lifecycle:
+  Carefully selected production technologies utilized across the software development lifecycle :
 </p>
 
 <!-- Primary Tech Stack Ribbon -->
