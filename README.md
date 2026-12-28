@@ -116,14 +116,14 @@
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
         <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
       </p>
-      <h4>⚙️ Backend & Systems Architecture</h4>
+      <h4>⚙️ Backend & Systems Architecture </h4>
       <p>
         <img src="https://img.shields.io/badge/REST%20APIs-009688?style=flat-square&logo=fastapi&logoColor=white" alt="REST" />
         <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
         <img src="https://img.shields.io/badge/Microservices-38BDF8?style=flat-square&logo=diagram-next&logoColor=white" alt="Microservices" />
       </p>
-      <h4>🤖 AI Automation & Agentic Engineering</h4>
+      <h4>🤖 AI Automation & Agentic Engineering  </h4>
       <p>
         <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
         <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
