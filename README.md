@@ -108,7 +108,7 @@
 <table border="0" width="100%" cellpadding="6" cellspacing="0">
   <tr>
     <td width="50%" valign="top">
-      <h4>💻 Languages & Runtime Core</h4>
+      <h4> 💻 Languages & Runtime Core</h4>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
@@ -116,7 +116,7 @@
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
         <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
       </p>
-      <h4>⚙️ Backend & Systems Architecture </h4>
+      <h4> ⚙️ Backend & Systems Architecture </h4>
       <p>
         <img src="https://img.shields.io/badge/REST%20APIs-009688?style=flat-square&logo=fastapi&logoColor=white" alt="REST" />
         <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
